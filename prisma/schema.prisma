@@ -1,0 +1,17 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model ShortUrl {
+  id          String   @id @default(cuid())
+  originalUrl String
+  shortCode   String   @unique
+  strategy    String
+  createdAt   DateTime @default(now())
+
+  @@map("short_urls")
+}

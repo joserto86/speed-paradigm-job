@@ -1,0 +1,16 @@
+
+# ==========================================
+# CODEX - MULTIAGENT CONFIGURATION
+# ==========================================
+
+[agents]
+
+# Activar el sistema multiagente
+enabled = true
+
+# Máximo de agentes secundarios simultáneos
+max_concurrent_threads_per_session = 2
+
+# Los agentes deben trabajar bajo la configuración
+# de modelo y permisos de la sesión principal.
+interrupt_message = true
