@@ -78,10 +78,7 @@ function UrlFilters({ query }: { query: UrlQuery }) {
           <label htmlFor="startDate" className="text-sm font-bold text-slate-800">
             Desde
           </label>
-          <input
-            id="startDate"
-            name="startDate"
-            type="date"
+          <input id="startDate" name="startDate" type="date"
             defaultValue={query.startDate}
             className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 focus:border-sky-500 focus:outline-none focus:ring-4 focus:ring-sky-100"
           />
@@ -90,10 +87,7 @@ function UrlFilters({ query }: { query: UrlQuery }) {
           <label htmlFor="endDate" className="text-sm font-bold text-slate-800">
             Hasta
           </label>
-          <input
-            id="endDate"
-            name="endDate"
-            type="date"
+          <input id="endDate" name="endDate" type="date"
             defaultValue={query.endDate}
             className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 focus:border-sky-500 focus:outline-none focus:ring-4 focus:ring-sky-100"
           />
@@ -102,10 +96,7 @@ function UrlFilters({ query }: { query: UrlQuery }) {
           <label htmlFor="originalUrl" className="text-sm font-bold text-slate-800">
             URL original
           </label>
-          <input
-            id="originalUrl"
-            name="originalUrl"
-            type="search"
+          <input id="originalUrl" name="originalUrl" type="search"
             defaultValue={query.originalUrl}
             placeholder="Buscar URL"
             className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 focus:border-sky-500 focus:outline-none focus:ring-4 focus:ring-sky-100"
